@@ -1,119 +1,32 @@
-# 🌟 Hey there, I'm Naima! 
+## Hi, I'm Naima 👋
 
-<div align="center">
-  <h2>🤖 Aspiring Machine Learning Scientist 🧠 | 📊 Data Enthusiast | 💡 Problem Solver</h2>
-  <img src="https://media3.giphy.com/media/RbDKaczqWovIugyJmW/200.gif?cid=790b7611rs7ehiume1k770z04jnkh93rx60t84i3n2wdq4rh&rid=200.gif&ct=g" alt="AI Animation" width="400" />
-</div>
+PhD student in AI/ML at **Université Ibn Zohr** (Agadir, Morocco), in the Laboratoire des Systèmes Informatiques et Vision, Faculté des Sciences d'Agadir, supervised by Prof. Assma Azeroual. My PhD is funded by a CNRST PhD-Associate Scholarship (PASS).
 
-## 🚀 About Me
+### 🔬 Research
 
-```python
-class NaimaTakiouti:
-    def __init__(self):
-        self.name = "Naima Takiouti"
-        self.role = "Aspiring ML Scientist"
-        self.location = "Morocco 🇲🇦"
-        self.passions = ["AI", "Data Science", "Machine Learning"]
-        self.currently_learning = ["Deep Learning", "MLOps", "Generative AI"]
-        self.fun_fact = "I turn coffee into code and data into insights! ☕→💻"
-    
-    def say_hi(self):
-        print("Thanks for dropping by! Let's build something amazing together 🌟")
+My thesis is on **data efficiency in text-to-video (T2V) generation**: how much data, and what kind of data, video diffusion models really need, and how to train them well when data and compute are limited.
 
-me = NaimaTakiouti()
-me.say_hi()
-```
+### 📄 Publications
 
-## 🛠️ Tech Arsenal
+- **N. Takiouti**, A. Azeroual. *Data Efficiency in Text-to-Video Generation: A Systematic Taxonomy, Empirical Audit, and Benchmark Design.* INTELSYST 2026.
 
-<div align="center">
+### 🛠️ Tools
 
-### Languages & Frameworks
-![Python](https://img.shields.io/badge/Python-2D1B3D?style=for-the-badge&logo=python&logoColor=00FFFF)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2D1B3D?style=for-the-badge&logo=tensorflow&logoColor=FF6B9D)
-![PyTorch](https://img.shields.io/badge/PyTorch-2D1B3D?style=for-the-badge&logo=pytorch&logoColor=00FFFF)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-2D1B3D?style=for-the-badge&logo=scikit-learn&logoColor=FF6B9D)
-![Pandas](https://img.shields.io/badge/Pandas-2D1B3D?style=for-the-badge&logo=pandas&logoColor=00FFFF)
-![NumPy](https://img.shields.io/badge/NumPy-2D1B3D?style=for-the-badge&logo=numpy&logoColor=FF6B9D)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-### Tools & Platforms
-![Jupyter](https://img.shields.io/badge/Jupyter-1A0F2E?style=for-the-badge&logo=jupyter&logoColor=00FFFF)
-![Git](https://img.shields.io/badge/Git-1A0F2E?style=for-the-badge&logo=git&logoColor=FF6B9D)
-![Docker](https://img.shields.io/badge/Docker-1A0F2E?style=for-the-badge&logo=docker&logoColor=00FFFF)
-![AWS](https://img.shields.io/badge/AWS-1A0F2E?style=for-the-badge&logo=amazonaws&logoColor=FF6B9D)
-![Linux](https://img.shields.io/badge/Linux-1A0F2E?style=for-the-badge&logo=linux&logoColor=00FFFF)
+### 🌐 Find me
 
-</div>
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--6957--1731-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6957-1731)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-naima--takiouti-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naima-takiouti)
+[![X](https://img.shields.io/badge/X-@itsnaima101-000000?style=flat&logo=x&logoColor=white)](https://x.com/itsnaima101)
 
-## 🌐 Let's Connect & Collaborate!
-
-<div align="center">
-  <a href="https://linkedin.com/in/naima-takiouti" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-2D1B3D?style=for-the-badge&logo=linkedin&logoColor=00FFFF" alt="LinkedIn"/>
-  </a>
-  <a href="https://kaggle.com/naimatakiouti" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-2D1B3D?style=for-the-badge&logo=kaggle&logoColor=FF6B9D" alt="Kaggle"/>
-  </a>
-  </a>
-  <a href="https://fiverr.com/naimatakiouti" target="_blank">
-    <img src="https://img.shields.io/badge/Fiverr-2D1B3D?style=for-the-badge&logo=fiverr&logoColor=00FFFF" alt="Fiverr"/>
-  </a>
-  <a href="https://x.com/itsnaima101" target="_blank">
-    <img src="https://img.shields.io/badge/X-2D1B3D?style=for-the-badge&logo=x&logoColor=FF6B9D" alt="X"/>
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=naimataki&label=Profile%20Views&color=FF6B9D&style=for-the-badge" alt="Profile Views" />
-</div>
-
-## 💼 Need ML/Data Science Services?
-
-<div align="center">
-  <a href="https://fiverr.com/naimatakiouti" target="_blank">
-    <img src="https://img.shields.io/badge/🚀%20Check%20Out%20My%20Gigs-FF6B9D?style=for-the-badge&logoColor=FFFFFF" alt="Fiverr Services"/>
-  </a>
-</div>
-
-<p align="center">
-  <em>From data analysis to machine learning models - I offer professional ML and data science services!</em>
-</p>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=naimataki&show_icons=true&theme=dark&bg_color=1A0F2E&title_color=FF6B9D&text_color=FFFFFF&icon_color=00FFFF&border_color=2D1B3D&hide_border=false"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naimataki&layout=compact&theme=dark&bg_color=1A0F2E&title_color=FF6B9D&text_color=FFFFFF&border_color=2D1B3D&hide_border=false"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=naimataki&theme=dark&background=1A0F2E&stroke=FF6B9D&ring=FF6B9D&fire=00FFFF&currStreakLabel=FF6B9D&sideLabels=FFFFFF&currStreakNum=00FFFF&dates=FFFFFF&sideNums=FF6B9D&border=2D1B3D" alt="GitHub Streak"/>
-</div>
-
-## 🎯 Current Focus
-
-- 🔬 **Research**: Exploring cutting-edge ML algorithms and their applications
-- 🌱 **Learning**: Deep diving into MLOps and production ML systems
-- 🤝 **Collaboration**: Open to exciting projects and research opportunities
-- 📝 **Sharing**: Writing about ML insights and data science discoveries
-
-## 💡 Fun Facts
-
-- 🧠 I believe AI will revolutionize how we solve complex problems
-- 📚 Always learning something new in the ML space
-- 🎨 I love making data beautiful and insights actionable
-- 🌍 Passionate about using AI for scientific discoveries
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,1,2&height=100&section=footer&text=&fontSize=0&colors=FF6B9D,2D1B3D,1A0F2E" width="100%"/>
-  <h3>🚀 Thanks for visiting! Let's build the future together! ✨</h3>
-  <p><em>Feel free to reach out - I'm always excited to collaborate on amazing projects!</em></p>
-</div>
-
-<div align="center">
-  <b>⭐ Don't forget to star my repositories if you find them interesting! ⭐</b>
-</div>
+Open to research collaborations on video generation, diffusion models and data-efficient learning.
